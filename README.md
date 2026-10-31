@@ -45,6 +45,13 @@ The verified renders `oglc-x3d-regression` diffs new renders of Web3D's X3D
 examples against, one `<archive>.<path>.png` and `.json` per document.
 `OPENGLCONTEXT_X3D_BASELINE` points somewhere else.
 
+## `x3d_samples/`
+
+The verified renders of the node samples in `docs/samples/nodes`, which
+`oglc-x3d-regression --samples` diffs new renders against: one
+`Samples.<Node>.png` and `.json` per sample. `OPENGLCONTEXT_X3D_BASELINE`
+names a directory whose `samples` folder holds them.
+
 ## `x3d_xite/`
 
 The same documents drawn by X_ITE, the JavaScript X3D browser Web3D publishes
