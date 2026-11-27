@@ -1,0 +1,24 @@
+{
+  "scene": "Samples/LightProbeGrid",
+  "slug": "Samples.LightProbeGrid",
+  "document": "/workspaces/OpenGL-dev/openglcontext/.claude/worktrees/temporal-lighting/docs/samples/nodes/LightProbeGrid.x3d",
+  "problems": [],
+  "viewpoint": {
+    "description": "",
+    "DEF": ""
+  },
+  "loads_waited": false,
+  "frames": 8,
+  "size": [
+    640,
+    480
+  ],
+  "git": "da4b3630-dirty",
+  "rendered_at": "2026-11-27T12:39:05",
+  "gl_renderer": "Radeon 8060S Graphics (radeonsi, gfx1151, LLVM 20.1.2, DRM 3.64, 7.0.0-43-generic)",
+  "gl_version": "4.6 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.5",
+  "reference": null,
+  "reference_errors": [],
+  "upstream": null,
+  "reference_difference": null
+}
