@@ -1,0 +1,29 @@
+{
+  "scene": "ABeautifulGame",
+  "slug": "ABeautifulGame",
+  "camera": null,
+  "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ABeautifulGame/glTF-Binary/ABeautifulGame.glb",
+  "load_context": "url",
+  "load_seconds": 1.291,
+  "fps": 340.7806,
+  "background": "cube",
+  "environment": "/workspaces/OpenGL-dev/openglcontext/.claude/worktrees/vk-baselines/OpenGLContext/resources/environment/pimbackground_",
+  "ibl_intensity": "0.9",
+  "framing": {
+    "yaw": 0.6,
+    "elevation": 0.12,
+    "tilt": 0.05,
+    "margin": 0.9
+  },
+  "anim_time": null,
+  "frames": 8,
+  "delay": 0.5,
+  "size": [
+    900,
+    640
+  ],
+  "api": "vulkan",
+  "git": "17a63352-dirty",
+  "rendered_at": "2026-12-10T02:15:34",
+  "vulkan_device": "Radeon 8060S Graphics (RADV GFX1151) (Vulkan 1.4.318)"
+}

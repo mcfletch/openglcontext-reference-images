@@ -1,0 +1,29 @@
+{
+  "scene": "SciFiHelmet",
+  "slug": "SciFiHelmet",
+  "camera": null,
+  "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/SciFiHelmet/glTF/SciFiHelmet.gltf",
+  "load_context": "url",
+  "load_seconds": 0.154,
+  "fps": 1036.5979,
+  "background": "sky",
+  "environment": null,
+  "ibl_intensity": null,
+  "framing": {
+    "yaw": -0.6,
+    "elevation": 0.05,
+    "tilt": 0.0,
+    "margin": 0.68
+  },
+  "anim_time": null,
+  "frames": 8,
+  "delay": 0.5,
+  "size": [
+    900,
+    640
+  ],
+  "api": "vulkan",
+  "git": "195e9296-dirty",
+  "rendered_at": "2026-12-10T02:31:17",
+  "vulkan_device": "Radeon 8060S Graphics (RADV GFX1151) (Vulkan 1.4.318)"
+}

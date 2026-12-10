@@ -1,0 +1,29 @@
+{
+  "scene": "MeshoptCubeTest",
+  "slug": "MeshoptCubeTest",
+  "camera": null,
+  "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/MeshoptCubeTest/glTF/MeshoptCubeTest.gltf",
+  "load_context": "url",
+  "load_seconds": 0.063,
+  "fps": 369.6914,
+  "background": "sky",
+  "environment": null,
+  "ibl_intensity": null,
+  "framing": {
+    "yaw": 0.0,
+    "elevation": 0.0,
+    "tilt": 0.0,
+    "margin": 1.05
+  },
+  "anim_time": 0.5,
+  "frames": 8,
+  "delay": 0.5,
+  "size": [
+    900,
+    640
+  ],
+  "api": "vulkan",
+  "git": "195e9296-dirty",
+  "rendered_at": "2026-12-10T02:31:17",
+  "vulkan_device": "Radeon 8060S Graphics (RADV GFX1151) (Vulkan 1.4.318)"
+}

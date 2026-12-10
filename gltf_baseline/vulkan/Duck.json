@@ -1,0 +1,29 @@
+{
+  "scene": "Duck",
+  "slug": "Duck",
+  "camera": null,
+  "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/Duck/glTF-Binary/Duck.glb",
+  "load_context": "url",
+  "load_seconds": 0.063,
+  "fps": 726.2756,
+  "background": "sky",
+  "environment": null,
+  "ibl_intensity": null,
+  "framing": {
+    "yaw": -0.6,
+    "elevation": 0.05,
+    "tilt": 0.0,
+    "margin": 0.9
+  },
+  "anim_time": null,
+  "frames": 8,
+  "delay": 0.5,
+  "size": [
+    900,
+    640
+  ],
+  "api": "vulkan",
+  "git": "17a63352-dirty",
+  "rendered_at": "2026-12-10T02:15:34",
+  "vulkan_device": "Radeon 8060S Graphics (RADV GFX1151) (Vulkan 1.4.318)"
+}

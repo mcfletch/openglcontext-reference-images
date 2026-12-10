@@ -1,0 +1,29 @@
+{
+  "scene": "Parthenon",
+  "slug": "Parthenon__cam07",
+  "camera": 7,
+  "url": "/workspaces/OpenGL-dev/parthenon/parthenon.glb",
+  "load_context": "local",
+  "load_seconds": 0.175,
+  "fps": 119.2903,
+  "background": "sky",
+  "environment": null,
+  "ibl_intensity": null,
+  "framing": {
+    "yaw": 0.0,
+    "elevation": 0.0,
+    "tilt": 0.0,
+    "margin": 1.05
+  },
+  "anim_time": null,
+  "frames": 8,
+  "delay": 0.5,
+  "size": [
+    900,
+    640
+  ],
+  "api": "vulkan",
+  "git": "195e9296-dirty",
+  "rendered_at": "2026-12-10T02:51:44",
+  "vulkan_device": "Radeon 8060S Graphics (RADV GFX1151) (Vulkan 1.4.318)"
+}

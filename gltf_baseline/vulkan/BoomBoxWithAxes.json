@@ -1,0 +1,29 @@
+{
+  "scene": "BoomBoxWithAxes",
+  "slug": "BoomBoxWithAxes",
+  "camera": null,
+  "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/BoomBoxWithAxes/glTF/BoomBoxWithAxes.gltf",
+  "load_context": "url",
+  "load_seconds": 0.206,
+  "fps": 1236.2471,
+  "background": "cube",
+  "environment": "brown_photostudio_02",
+  "ibl_intensity": "1.0",
+  "framing": {
+    "yaw": -0.6,
+    "elevation": 0.05,
+    "tilt": 0.0,
+    "margin": 0.9
+  },
+  "anim_time": null,
+  "frames": 8,
+  "delay": 0.5,
+  "size": [
+    900,
+    640
+  ],
+  "api": "vulkan",
+  "git": "195e9296-dirty",
+  "rendered_at": "2026-12-10T02:27:21",
+  "vulkan_device": "Radeon 8060S Graphics (RADV GFX1151) (Vulkan 1.4.318)"
+}

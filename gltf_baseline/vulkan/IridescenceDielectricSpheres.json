@@ -1,0 +1,29 @@
+{
+  "scene": "IridescenceDielectricSpheres",
+  "slug": "IridescenceDielectricSpheres",
+  "camera": null,
+  "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/IridescenceDielectricSpheres/glTF/IridescenceDielectricSpheres.gltf",
+  "load_context": "url",
+  "load_seconds": 0.218,
+  "fps": 97.3303,
+  "background": "cube",
+  "environment": "/workspaces/OpenGL-dev/openglcontext/.claude/worktrees/vk-baselines/OpenGLContext/resources/environment/studio_",
+  "ibl_intensity": "0.7",
+  "framing": {
+    "yaw": 0.5,
+    "elevation": 0.28,
+    "tilt": -0.12,
+    "margin": 1.2
+  },
+  "anim_time": null,
+  "frames": 8,
+  "delay": 0.5,
+  "size": [
+    900,
+    640
+  ],
+  "api": "vulkan",
+  "git": "195e9296-dirty",
+  "rendered_at": "2026-12-10T02:28:17",
+  "vulkan_device": "Radeon 8060S Graphics (RADV GFX1151) (Vulkan 1.4.318)"
+}

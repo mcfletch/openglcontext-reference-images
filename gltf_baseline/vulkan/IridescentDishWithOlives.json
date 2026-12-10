@@ -1,0 +1,29 @@
+{
+  "scene": "IridescentDishWithOlives",
+  "slug": "IridescentDishWithOlives",
+  "camera": null,
+  "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/IridescentDishWithOlives/glTF-Binary/IridescentDishWithOlives.glb",
+  "load_context": "url",
+  "load_seconds": 0.196,
+  "fps": 932.5929,
+  "background": "cube",
+  "environment": "brown_photostudio_02",
+  "ibl_intensity": "1.0",
+  "framing": {
+    "yaw": -0.5,
+    "elevation": 0.5,
+    "tilt": -0.32,
+    "margin": 0.9
+  },
+  "anim_time": 0.5,
+  "frames": 8,
+  "delay": 0.5,
+  "size": [
+    900,
+    640
+  ],
+  "api": "vulkan",
+  "git": "17a63352-dirty",
+  "rendered_at": "2026-12-10T02:15:34",
+  "vulkan_device": "Radeon 8060S Graphics (RADV GFX1151) (Vulkan 1.4.318)"
+}

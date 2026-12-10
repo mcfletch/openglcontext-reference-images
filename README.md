@@ -39,6 +39,18 @@ oglc-gltf-regression --bless    # re-establish, after reviewing the change
 `OPENGLCONTEXT_GLTF_BASELINE` points somewhere else, for a working copy of the
 baselines kept outside the checkout.
 
+### `gltf_baseline/vulkan/`
+
+The same views drawn on Vulkan, in the same layout, which
+`oglc-gltf-regression --api vulkan` diffs Vulkan renders against. Each
+`.json` names the API (`"api": "vulkan"`) and the Vulkan device that drew it.
+The report of a Vulkan run shows desktop GL's baseline beside each render.
+
+```bash
+oglc-gltf-regression --api vulkan            # compare
+oglc-gltf-regression --api vulkan --bless    # re-establish, after reviewing the change
+```
+
 ## `vulkan_parity/`
 
 The accepted Vulkan pictures of the refracting glass scenes of

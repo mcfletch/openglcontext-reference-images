@@ -1,0 +1,29 @@
+{
+  "scene": "PotOfCoals",
+  "slug": "PotOfCoals",
+  "camera": null,
+  "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/PotOfCoals/glTF-Binary/PotOfCoals.glb",
+  "load_context": "url",
+  "load_seconds": 0.216,
+  "fps": 962.7597,
+  "background": "cube",
+  "environment": "/workspaces/OpenGL-dev/openglcontext/.claude/worktrees/vk-baselines/OpenGLContext/resources/environment/pimbackground_",
+  "ibl_intensity": "0.9",
+  "framing": {
+    "yaw": 0.0,
+    "elevation": 0.55,
+    "tilt": -0.42,
+    "margin": 1.05
+  },
+  "anim_time": null,
+  "frames": 8,
+  "delay": 0.5,
+  "size": [
+    900,
+    640
+  ],
+  "api": "vulkan",
+  "git": "195e9296-dirty",
+  "rendered_at": "2026-12-10T02:17:56",
+  "vulkan_device": "Radeon 8060S Graphics (RADV GFX1151) (Vulkan 1.4.318)"
+}
