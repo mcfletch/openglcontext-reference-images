@@ -39,6 +39,13 @@ oglc-gltf-regression --bless    # re-establish, after reviewing the change
 `OPENGLCONTEXT_GLTF_BASELINE` points somewhere else, for a working copy of the
 baselines kept outside the checkout.
 
+## `vulkan_parity/`
+
+The accepted Vulkan pictures of the refracting glass scenes of
+OpenGLContext's `tests/unit/test_vulkan_parity.py`, drawn on lavapipe, which
+that test compares Vulkan's glass with in place of desktop GL's picture.
+`python -m tests.unit.test_vulkan_parity --accept` draws them.
+
 ## `x3d_baseline/`
 
 The verified renders `oglc-x3d-regression` diffs new renders of Web3D's X3D
