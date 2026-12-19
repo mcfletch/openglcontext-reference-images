@@ -4,8 +4,8 @@
   "camera": null,
   "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/IridescentDishWithOlives/glTF-Binary/IridescentDishWithOlives.glb",
   "load_context": "url",
-  "load_seconds": 0.196,
-  "fps": 932.5929,
+  "load_seconds": 0.173,
+  "fps": 860.0316,
   "background": "cube",
   "environment": "brown_photostudio_02",
   "ibl_intensity": "1.0",
@@ -23,7 +23,8 @@
     640
   ],
   "api": "vulkan",
-  "git": "17a63352-dirty",
-  "rendered_at": "2026-12-10T02:15:34",
-  "vulkan_device": "Radeon 8060S Graphics (RADV GFX1151) (Vulkan 1.4.318)"
+  "rays": false,
+  "git": "86e74547-dirty",
+  "rendered_at": "2026-12-19T05:26:43",
+  "vulkan_device": "NVIDIA GeForce RTX 3060 Ti (Vulkan 1.4.312)"
 }

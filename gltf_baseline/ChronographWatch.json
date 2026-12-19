@@ -4,10 +4,10 @@
   "camera": null,
   "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ChronographWatch/glTF-Binary/ChronographWatch.glb",
   "load_context": "url",
-  "load_seconds": 0.188,
-  "fps": 227.5493,
+  "load_seconds": 0.215,
+  "fps": 540.9467,
   "background": "cube",
-  "environment": "/workspaces/OpenGL-dev/openglcontext/.claude/worktrees/x3d-xflakes/OpenGLContext/resources/environment/pimbackground_",
+  "environment": "/workspaces/OpenGL-dev/openglcontext/OpenGLContext/resources/environment/pimbackground_",
   "ibl_intensity": "0.9",
   "framing": {
     "yaw": 0.0,
@@ -22,8 +22,10 @@
     900,
     640
   ],
-  "git": "5417a803-dirty",
-  "rendered_at": "2026-10-09T21:47:50",
-  "gl_renderer": "Radeon 8060S Graphics (radeonsi, gfx1151, LLVM 20.1.2, DRM 3.64, 7.0.0-38-generic)",
-  "gl_version": "4.6 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.2"
+  "api": "gl",
+  "rays": false,
+  "git": "86e74547-dirty",
+  "rendered_at": "2026-12-19T05:25:24",
+  "gl_renderer": "NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2",
+  "gl_version": "3.3.0 NVIDIA 580.196.07"
 }

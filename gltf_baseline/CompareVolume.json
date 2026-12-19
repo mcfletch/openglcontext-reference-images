@@ -4,8 +4,8 @@
   "camera": null,
   "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CompareVolume/glTF-Binary/CompareVolume.glb",
   "load_context": "url",
-  "load_seconds": 0.074,
-  "fps": 1842.299,
+  "load_seconds": 0.094,
+  "fps": 723.6225,
   "background": "cube",
   "environment": "brown_photostudio_02",
   "ibl_intensity": "1.0",
@@ -22,8 +22,10 @@
     900,
     640
   ],
-  "git": "4684816-dirty",
-  "rendered_at": "2026-07-17T01:39:11",
+  "api": "gl",
+  "rays": false,
+  "git": "86e74547-dirty",
+  "rendered_at": "2026-12-19T05:25:24",
   "gl_renderer": "NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2",
-  "gl_version": "4.6.0 NVIDIA 580.159.03"
+  "gl_version": "3.3.0 NVIDIA 580.196.07"
 }

@@ -4,10 +4,10 @@
   "camera": null,
   "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/IridescenceLamp/glTF-Binary/IridescenceLamp.glb",
   "load_context": "url",
-  "load_seconds": 0.189,
-  "fps": 613.0497,
+  "load_seconds": 0.127,
+  "fps": 858.2262,
   "background": "cube",
-  "environment": "/workspaces/OpenGL-dev/openglcontext/.claude/worktrees/vk-baselines/OpenGLContext/resources/environment/pimbackground_",
+  "environment": "/workspaces/OpenGL-dev/openglcontext/OpenGLContext/resources/environment/pimbackground_",
   "ibl_intensity": "0.9",
   "framing": {
     "yaw": 0.0,
@@ -23,7 +23,8 @@
     640
   ],
   "api": "vulkan",
-  "git": "195e9296-dirty",
-  "rendered_at": "2026-12-10T02:17:31",
-  "vulkan_device": "Radeon 8060S Graphics (RADV GFX1151) (Vulkan 1.4.318)"
+  "rays": false,
+  "git": "86e74547-dirty",
+  "rendered_at": "2026-12-19T05:26:43",
+  "vulkan_device": "NVIDIA GeForce RTX 3060 Ti (Vulkan 1.4.312)"
 }
