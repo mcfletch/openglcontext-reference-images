@@ -4,8 +4,8 @@
   "camera": 0,
   "url": "/home/mcfletch/.config/openglcontext/content/packs/openglcontext/gltf-research-scenes/gltf_research_scenes/scenes/dragon/gltf/dragon_extended.glb",
   "load_context": "local",
-  "load_seconds": 0.067,
-  "fps": 500.7832,
+  "load_seconds": 0.064,
+  "fps": 505.7036,
   "background": "none",
   "environment": null,
   "ibl_intensity": null,
@@ -25,6 +25,6 @@
   "api": "vulkan",
   "rays": true,
   "git": "d05ff93d-dirty",
-  "rendered_at": "2026-12-19T09:04:54",
+  "rendered_at": "2026-12-19T11:23:22",
   "vulkan_device": "NVIDIA GeForce RTX 3060 Ti (Vulkan 1.4.312)"
 }

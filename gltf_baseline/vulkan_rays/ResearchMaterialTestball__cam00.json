@@ -4,8 +4,8 @@
   "camera": 0,
   "url": "/home/mcfletch/.config/openglcontext/content/packs/openglcontext/gltf-research-scenes/gltf_research_scenes/scenes/material-testball/gltf/material_testball_extended.glb",
   "load_context": "local",
-  "load_seconds": 0.047,
-  "fps": 542.8587,
+  "load_seconds": 0.048,
+  "fps": 530.3954,
   "background": "cube",
   "environment": "/home/mcfletch/.config/openglcontext/content/packs/openglcontext/gltf-research-scenes/gltf_research_scenes/scenes/common/sunflowers_environment.hdr",
   "ibl_intensity": "1.181245",
@@ -25,6 +25,6 @@
   "api": "vulkan",
   "rays": true,
   "git": "d05ff93d-dirty",
-  "rendered_at": "2026-12-19T09:04:54",
+  "rendered_at": "2026-12-19T11:23:22",
   "vulkan_device": "NVIDIA GeForce RTX 3060 Ti (Vulkan 1.4.312)"
 }
