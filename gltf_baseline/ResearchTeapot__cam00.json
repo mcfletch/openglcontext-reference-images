@@ -1,0 +1,31 @@
+{
+  "scene": "ResearchTeapot",
+  "slug": "ResearchTeapot__cam00",
+  "camera": 0,
+  "url": "/home/mcfletch/.config/openglcontext/content/packs/openglcontext/gltf-research-scenes/gltf_research_scenes/scenes/teapot/gltf/teapot_extended.glb",
+  "load_context": "local",
+  "load_seconds": 0.045,
+  "fps": 4.5662,
+  "background": "cube",
+  "environment": "/home/mcfletch/.config/openglcontext/content/packs/openglcontext/gltf-research-scenes/gltf_research_scenes/scenes/common/sunflowers_environment.hdr",
+  "ibl_intensity": "1.181245",
+  "framing": {
+    "yaw": 0.0,
+    "elevation": 0.0,
+    "tilt": 0.0,
+    "margin": 1.05
+  },
+  "anim_time": null,
+  "frames": 8,
+  "delay": 0.5,
+  "size": [
+    900,
+    640
+  ],
+  "api": "gl",
+  "rays": false,
+  "git": "d05ff93d-dirty",
+  "rendered_at": "2026-12-19T08:29:28",
+  "gl_renderer": "NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2",
+  "gl_version": "3.3.0 NVIDIA 580.196.07"
+}

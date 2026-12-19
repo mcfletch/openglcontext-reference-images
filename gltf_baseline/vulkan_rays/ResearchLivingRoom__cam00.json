@@ -1,0 +1,30 @@
+{
+  "scene": "ResearchLivingRoom",
+  "slug": "ResearchLivingRoom__cam00",
+  "camera": 0,
+  "url": "/home/mcfletch/.config/openglcontext/content/packs/openglcontext/gltf-research-scenes/gltf_research_scenes/scenes/living-room/gltf/living_room_extended.glb",
+  "load_context": "local",
+  "load_seconds": 0.171,
+  "fps": 286.6096,
+  "background": "cube",
+  "environment": "/home/mcfletch/.config/openglcontext/content/packs/openglcontext/gltf-research-scenes/gltf_research_scenes/scenes/common/sunflowers_environment.hdr",
+  "ibl_intensity": "13.004234",
+  "framing": {
+    "yaw": 0.0,
+    "elevation": 0.0,
+    "tilt": 0.0,
+    "margin": 1.05
+  },
+  "anim_time": null,
+  "frames": 8,
+  "delay": 0.5,
+  "size": [
+    900,
+    640
+  ],
+  "api": "vulkan",
+  "rays": true,
+  "git": "d05ff93d-dirty",
+  "rendered_at": "2026-12-19T09:04:54",
+  "vulkan_device": "NVIDIA GeForce RTX 3060 Ti (Vulkan 1.4.312)"
+}

@@ -1,0 +1,31 @@
+{
+  "scene": "ResearchLamp",
+  "slug": "ResearchLamp__cam00",
+  "camera": 0,
+  "url": "/home/mcfletch/.config/openglcontext/content/packs/openglcontext/gltf-research-scenes/gltf_research_scenes/scenes/lamp/gltf/lamp_extended.glb",
+  "load_context": "local",
+  "load_seconds": 0.233,
+  "fps": 4.2145,
+  "background": "none",
+  "environment": null,
+  "ibl_intensity": null,
+  "framing": {
+    "yaw": 0.0,
+    "elevation": 0.0,
+    "tilt": 0.0,
+    "margin": 1.05
+  },
+  "anim_time": null,
+  "frames": 8,
+  "delay": 0.5,
+  "size": [
+    900,
+    640
+  ],
+  "api": "gl",
+  "rays": false,
+  "git": "d05ff93d-dirty",
+  "rendered_at": "2026-12-19T08:29:28",
+  "gl_renderer": "NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2",
+  "gl_version": "3.3.0 NVIDIA 580.196.07"
+}
