@@ -4,8 +4,8 @@
   "camera": 0,
   "url": "/home/mcfletch/.config/openglcontext/content/packs/openglcontext/gltf-research-scenes/gltf_research_scenes/scenes/bathroom/gltf/bathroom_extended.glb",
   "load_context": "local",
-  "load_seconds": 0.509,
-  "fps": 9.2029,
+  "load_seconds": 0.503,
+  "fps": 8.8367,
   "background": "none",
   "environment": null,
   "ibl_intensity": null,
@@ -24,8 +24,8 @@
   ],
   "api": "gl",
   "rays": false,
-  "git": "9b0190aa-dirty",
-  "rendered_at": "2026-12-20T17:55:41",
+  "git": "7d9a1081-dirty",
+  "rendered_at": "2026-12-20T20:19:23",
   "gl_renderer": "NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2",
   "gl_version": "3.3.0 NVIDIA 580.196.07"
 }

@@ -4,8 +4,8 @@
   "camera": 0,
   "url": "/home/mcfletch/.config/openglcontext/content/packs/openglcontext/gltf-research-scenes/gltf_research_scenes/scenes/living-room/gltf/living_room_extended.glb",
   "load_context": "local",
-  "load_seconds": 0.191,
-  "fps": 3.9092,
+  "load_seconds": 0.19,
+  "fps": 12.2027,
   "background": "cube",
   "environment": "/home/mcfletch/.config/openglcontext/content/packs/openglcontext/gltf-research-scenes/gltf_research_scenes/scenes/common/sunflowers_environment.hdr",
   "ibl_intensity": "13.004234",
@@ -24,8 +24,8 @@
   ],
   "api": "gl",
   "rays": false,
-  "git": "d05ff93d-dirty",
-  "rendered_at": "2026-12-19T08:29:28",
+  "git": "7d9a1081-dirty",
+  "rendered_at": "2026-12-20T20:19:23",
   "gl_renderer": "NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2",
   "gl_version": "3.3.0 NVIDIA 580.196.07"
 }
