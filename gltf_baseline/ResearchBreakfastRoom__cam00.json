@@ -4,8 +4,8 @@
   "camera": 0,
   "url": "/home/mcfletch/.config/openglcontext/content/packs/openglcontext/gltf-research-scenes/gltf_research_scenes/scenes/breakfast-room/gltf/breakfast_room_extended.glb",
   "load_context": "local",
-  "load_seconds": 0.141,
-  "fps": 4.1368,
+  "load_seconds": 0.144,
+  "fps": 11.9089,
   "background": "cube",
   "environment": "/home/mcfletch/.config/openglcontext/content/packs/openglcontext/gltf-research-scenes/gltf_research_scenes/scenes/breakfast-room/gltf/breakfast_room_environment.hdr",
   "ibl_intensity": "1.0",
@@ -24,8 +24,8 @@
   ],
   "api": "gl",
   "rays": false,
-  "git": "d05ff93d-dirty",
-  "rendered_at": "2026-12-19T08:29:28",
+  "git": "e4003f84-dirty",
+  "rendered_at": "2026-12-20T16:22:03",
   "gl_renderer": "NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2",
   "gl_version": "3.3.0 NVIDIA 580.196.07"
 }

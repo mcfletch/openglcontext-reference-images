@@ -4,8 +4,8 @@
   "camera": 0,
   "url": "/home/mcfletch/.config/openglcontext/content/packs/openglcontext/gltf-research-scenes/gltf_research_scenes/scenes/veach-bidir/gltf/veach_bidir_extended.glb",
   "load_context": "local",
-  "load_seconds": 0.039,
-  "fps": 7.2151,
+  "load_seconds": 0.042,
+  "fps": 16.8136,
   "background": "none",
   "environment": null,
   "ibl_intensity": null,
@@ -24,8 +24,8 @@
   ],
   "api": "gl",
   "rays": false,
-  "git": "d05ff93d-dirty",
-  "rendered_at": "2026-12-19T08:29:28",
+  "git": "e4003f84-dirty",
+  "rendered_at": "2026-12-20T16:22:03",
   "gl_renderer": "NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2",
   "gl_version": "3.3.0 NVIDIA 580.196.07"
 }
