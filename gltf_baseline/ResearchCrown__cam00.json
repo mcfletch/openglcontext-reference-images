@@ -4,8 +4,8 @@
   "camera": 0,
   "url": "/home/mcfletch/.config/openglcontext/content/packs/openglcontext/gltf-research-scenes/gltf_research_scenes/scenes/crown/gltf/crown_extended.glb",
   "load_context": "local",
-  "load_seconds": 0.513,
-  "fps": 2.8458,
+  "load_seconds": 0.498,
+  "fps": 2.8875,
   "background": "none",
   "environment": null,
   "ibl_intensity": null,
@@ -24,8 +24,8 @@
   ],
   "api": "gl",
   "rays": false,
-  "git": "e4003f84-dirty",
-  "rendered_at": "2026-12-20T16:22:03",
+  "git": "9b0190aa-dirty",
+  "rendered_at": "2026-12-20T17:55:41",
   "gl_renderer": "NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2",
   "gl_version": "3.3.0 NVIDIA 580.196.07"
 }
