@@ -4,8 +4,8 @@
   "camera": 0,
   "url": "/home/mcfletch/.config/openglcontext/content/packs/openglcontext/gltf-research-scenes/gltf_research_scenes/scenes/cornell-box/gltf/cornell_box_extended.glb",
   "load_context": "local",
-  "load_seconds": 0.039,
-  "fps": 6.4616,
+  "load_seconds": 0.04,
+  "fps": 98.0892,
   "background": "none",
   "environment": null,
   "ibl_intensity": null,
@@ -24,8 +24,8 @@
   ],
   "api": "gl",
   "rays": false,
-  "git": "d05ff93d-dirty",
-  "rendered_at": "2026-12-19T08:29:28",
+  "git": "6b679d1b-dirty",
+  "rendered_at": "2026-12-20T06:53:45",
   "gl_renderer": "NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2",
   "gl_version": "3.3.0 NVIDIA 580.196.07"
 }
