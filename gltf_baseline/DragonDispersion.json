@@ -4,8 +4,8 @@
   "camera": null,
   "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/DragonDispersion/glTF-Binary/DragonDispersion.glb",
   "load_context": "url",
-  "load_seconds": 0.085,
-  "fps": 2336.8522,
+  "load_seconds": 0.088,
+  "fps": 726.61,
   "background": "cube",
   "environment": "brown_photostudio_02",
   "ibl_intensity": "1.0",
@@ -22,8 +22,10 @@
     900,
     640
   ],
-  "git": "4684816-dirty",
-  "rendered_at": "2026-07-17T01:39:11",
+  "api": "gl",
+  "rays": false,
+  "git": "b28a6c66-dirty",
+  "rendered_at": "2026-12-20T19:52:23",
   "gl_renderer": "NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2",
-  "gl_version": "4.6.0 NVIDIA 580.159.03"
+  "gl_version": "3.3.0 NVIDIA 580.196.07"
 }
