@@ -4,8 +4,8 @@
   "camera": null,
   "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/DispersionTest/glTF-Binary/DispersionTest.glb",
   "load_context": "url",
-  "load_seconds": 0.062,
-  "fps": 459.4959,
+  "load_seconds": 0.053,
+  "fps": 722.5021,
   "background": "cube",
   "environment": "brown_photostudio_02",
   "ibl_intensity": "1.0",
@@ -23,7 +23,8 @@
     640
   ],
   "api": "vulkan",
-  "git": "195e9296-dirty",
-  "rendered_at": "2026-12-10T02:17:19",
-  "vulkan_device": "Radeon 8060S Graphics (RADV GFX1151) (Vulkan 1.4.318)"
+  "rays": false,
+  "git": "50ef6d32-dirty",
+  "rendered_at": "2026-12-21T02:57:04",
+  "vulkan_device": "NVIDIA GeForce RTX 3060 Ti (Vulkan 1.4.312)"
 }

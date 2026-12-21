@@ -5,7 +5,7 @@
   "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/MosquitoInAmber/glTF-Binary/MosquitoInAmber.glb",
   "load_context": "url",
   "load_seconds": 0.366,
-  "fps": 912.1532,
+  "fps": 862.1804,
   "background": "cube",
   "environment": "brown_photostudio_02",
   "ibl_intensity": "1.0",
@@ -24,7 +24,7 @@
   ],
   "api": "vulkan",
   "rays": false,
-  "git": "86e74547-dirty",
-  "rendered_at": "2026-12-19T05:26:43",
+  "git": "50ef6d32-dirty",
+  "rendered_at": "2026-12-21T02:57:04",
   "vulkan_device": "NVIDIA GeForce RTX 3060 Ti (Vulkan 1.4.312)"
 }

@@ -4,8 +4,8 @@
   "camera": null,
   "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/DragonDispersion/glTF-Binary/DragonDispersion.glb",
   "load_context": "url",
-  "load_seconds": 0.091,
-  "fps": 618.9309,
+  "load_seconds": 0.086,
+  "fps": 933.508,
   "background": "cube",
   "environment": "brown_photostudio_02",
   "ibl_intensity": "1.0",
@@ -23,7 +23,8 @@
     640
   ],
   "api": "vulkan",
-  "git": "195e9296-dirty",
-  "rendered_at": "2026-12-10T02:17:19",
-  "vulkan_device": "Radeon 8060S Graphics (RADV GFX1151) (Vulkan 1.4.318)"
+  "rays": false,
+  "git": "50ef6d32-dirty",
+  "rendered_at": "2026-12-21T02:57:04",
+  "vulkan_device": "NVIDIA GeForce RTX 3060 Ti (Vulkan 1.4.312)"
 }

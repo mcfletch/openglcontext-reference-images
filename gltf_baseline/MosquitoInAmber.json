@@ -4,8 +4,8 @@
   "camera": null,
   "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/MosquitoInAmber/glTF-Binary/MosquitoInAmber.glb",
   "load_context": "url",
-  "load_seconds": 0.489,
-  "fps": 776.3541,
+  "load_seconds": 0.365,
+  "fps": 704.6297,
   "background": "cube",
   "environment": "brown_photostudio_02",
   "ibl_intensity": "1.0",
@@ -24,8 +24,8 @@
   ],
   "api": "gl",
   "rays": false,
-  "git": "86e74547-dirty",
-  "rendered_at": "2026-12-19T05:25:24",
+  "git": "50ef6d32-dirty",
+  "rendered_at": "2026-12-21T02:57:22",
   "gl_renderer": "NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2",
   "gl_version": "3.3.0 NVIDIA 580.196.07"
 }

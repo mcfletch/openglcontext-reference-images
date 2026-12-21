@@ -4,8 +4,8 @@
   "camera": 0,
   "url": "/home/mcfletch/.config/openglcontext/content/packs/openglcontext/gltf-research-scenes/gltf_research_scenes/scenes/staircase/gltf/staircase_extended.glb",
   "load_context": "local",
-  "load_seconds": 0.595,
-  "fps": 53.6788,
+  "load_seconds": 0.582,
+  "fps": 49.2906,
   "background": "none",
   "environment": null,
   "ibl_intensity": null,
@@ -24,7 +24,7 @@
   ],
   "api": "vulkan",
   "rays": true,
-  "git": "d05ff93d-dirty",
-  "rendered_at": "2026-12-19T11:23:22",
+  "git": "50ef6d32-dirty",
+  "rendered_at": "2026-12-21T02:56:27",
   "vulkan_device": "NVIDIA GeForce RTX 3060 Ti (Vulkan 1.4.312)"
 }

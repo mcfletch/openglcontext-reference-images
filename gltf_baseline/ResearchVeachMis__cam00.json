@@ -4,8 +4,8 @@
   "camera": 0,
   "url": "/home/mcfletch/.config/openglcontext/content/packs/openglcontext/gltf-research-scenes/gltf_research_scenes/scenes/veach-mis/gltf/veach_mis_extended.glb",
   "load_context": "local",
-  "load_seconds": 0.041,
-  "fps": 17.2897,
+  "load_seconds": 0.04,
+  "fps": 16.4975,
   "background": "none",
   "environment": null,
   "ibl_intensity": null,
@@ -24,8 +24,8 @@
   ],
   "api": "gl",
   "rays": false,
-  "git": "e4003f84-dirty",
-  "rendered_at": "2026-12-20T16:22:03",
+  "git": "50ef6d32-dirty",
+  "rendered_at": "2026-12-21T01:31:08",
   "gl_renderer": "NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2",
   "gl_version": "3.3.0 NVIDIA 580.196.07"
 }
