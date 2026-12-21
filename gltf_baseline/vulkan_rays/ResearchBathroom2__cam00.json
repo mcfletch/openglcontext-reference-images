@@ -4,8 +4,8 @@
   "camera": 0,
   "url": "/home/mcfletch/.config/openglcontext/content/packs/openglcontext/gltf-research-scenes/gltf_research_scenes/scenes/bathroom2/gltf/bathroom2_extended.glb",
   "load_context": "local",
-  "load_seconds": 0.202,
-  "fps": 256.518,
+  "load_seconds": 0.207,
+  "fps": 399.2223,
   "background": "none",
   "environment": null,
   "ibl_intensity": null,
@@ -24,7 +24,7 @@
   ],
   "api": "vulkan",
   "rays": true,
-  "git": "32b35eb0-dirty",
-  "rendered_at": "2026-12-20T22:21:29",
+  "git": "032ea2f2-dirty",
+  "rendered_at": "2026-12-21T16:07:16",
   "vulkan_device": "NVIDIA GeForce RTX 3060 Ti (Vulkan 1.4.312)"
 }
