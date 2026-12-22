@@ -4,8 +4,8 @@
   "camera": null,
   "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/SpecularSilkPouf/glTF-Binary/SpecularSilkPouf.glb",
   "load_context": "url",
-  "load_seconds": 0.105,
-  "fps": 1135.7002,
+  "load_seconds": 0.091,
+  "fps": 1369.4259,
   "background": "cube",
   "environment": "brown_photostudio_02",
   "ibl_intensity": "1.0",
@@ -24,7 +24,7 @@
   ],
   "api": "vulkan",
   "rays": false,
-  "git": "86e74547-dirty",
-  "rendered_at": "2026-12-19T05:26:43",
-  "vulkan_device": "NVIDIA GeForce RTX 3060 Ti (Vulkan 1.4.312)"
+  "git": "5dc936e6-dirty",
+  "rendered_at": "2026-12-22T03:18:54",
+  "vulkan_device": "Radeon 8060S Graphics (RADV GFX1151) (Vulkan 1.4.318)"
 }

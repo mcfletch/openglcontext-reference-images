@@ -4,8 +4,8 @@
   "camera": null,
   "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/SpecularTest/glTF-Binary/SpecularTest.glb",
   "load_context": "url",
-  "load_seconds": 0.058,
-  "fps": 1016.8047,
+  "load_seconds": 0.082,
+  "fps": 612.4303,
   "background": "cube",
   "environment": "brown_photostudio_02",
   "ibl_intensity": "1.0",
@@ -22,8 +22,10 @@
     900,
     640
   ],
-  "git": "4684816-dirty",
-  "rendered_at": "2026-07-17T01:39:11",
-  "gl_renderer": "NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2",
-  "gl_version": "4.6.0 NVIDIA 580.159.03"
+  "api": "gl",
+  "rays": false,
+  "git": "5dc936e6-dirty",
+  "rendered_at": "2026-12-22T03:18:47",
+  "gl_renderer": "Radeon 8060S Graphics (radeonsi, gfx1151, LLVM 20.1.2, DRM 3.64, 7.0.0-48-generic)",
+  "gl_version": "4.6 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.5"
 }

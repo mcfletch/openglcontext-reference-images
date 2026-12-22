@@ -4,8 +4,8 @@
   "camera": null,
   "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/SpecularSilkPouf/glTF-Binary/SpecularSilkPouf.glb",
   "load_context": "url",
-  "load_seconds": 0.145,
-  "fps": 965.5668,
+  "load_seconds": 0.158,
+  "fps": 688.0011,
   "background": "cube",
   "environment": "brown_photostudio_02",
   "ibl_intensity": "1.0",
@@ -24,8 +24,8 @@
   ],
   "api": "gl",
   "rays": false,
-  "git": "86e74547-dirty",
-  "rendered_at": "2026-12-19T05:25:24",
-  "gl_renderer": "NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2",
-  "gl_version": "3.3.0 NVIDIA 580.196.07"
+  "git": "5dc936e6-dirty",
+  "rendered_at": "2026-12-22T03:18:47",
+  "gl_renderer": "Radeon 8060S Graphics (radeonsi, gfx1151, LLVM 20.1.2, DRM 3.64, 7.0.0-48-generic)",
+  "gl_version": "4.6 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.5"
 }

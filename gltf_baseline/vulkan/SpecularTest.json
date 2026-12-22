@@ -4,8 +4,8 @@
   "camera": null,
   "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/SpecularTest/glTF-Binary/SpecularTest.glb",
   "load_context": "url",
-  "load_seconds": 0.054,
-  "fps": 971.3635,
+  "load_seconds": 0.07,
+  "fps": 556.3861,
   "background": "cube",
   "environment": "brown_photostudio_02",
   "ibl_intensity": "1.0",
@@ -23,7 +23,8 @@
     640
   ],
   "api": "vulkan",
-  "git": "17a63352-dirty",
-  "rendered_at": "2026-12-10T02:14:18",
+  "rays": false,
+  "git": "5dc936e6-dirty",
+  "rendered_at": "2026-12-22T03:18:54",
   "vulkan_device": "Radeon 8060S Graphics (RADV GFX1151) (Vulkan 1.4.318)"
 }
